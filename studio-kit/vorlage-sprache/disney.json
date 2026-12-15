@@ -1,0 +1,66 @@
+{
+ "ticker": "Walt Disney died this week, 60 years ago   \u2022   1928: he loses the rights to his hit character Oswald   \u2022   On the train home he draws Mickey Mouse",
+ "date": "auto",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "He lost",
+    "everything",
+    "he didn't own"
+   ],
+   "hi": 1,
+   "say": "Walt Disney died this week, 60 years ago."
+  },
+  {
+   "type": "line",
+   "text": "The man behind Mickey Mouse",
+   "say": "American animator and film producer, the creator of the most famous mouse in the world."
+  },
+  {
+   "type": "stat",
+   "num": "1923",
+   "label": "His first studio goes bankrupt",
+   "say": "Nobody wants his cartoons. He is broke."
+  },
+  {
+   "type": "line",
+   "text": "His big hit: a rabbit called Oswald",
+   "say": "Oswald the Lucky Rabbit is a success in cinemas."
+  },
+  {
+   "type": "line",
+   "text": "The rights belong to the studio",
+   "say": "Not to Walt Disney. He just draws it."
+  },
+  {
+   "type": "line",
+   "text": "They take the rabbit and his team",
+   "say": "His producer demands a pay cut, then walks away with the rabbit and most of his animators."
+  },
+  {
+   "type": "stat",
+   "num": "1928",
+   "label": "A character he owns himself",
+   "source": "Steamboat Willie, the same year",
+   "say": "On the train home he draws a new character: Mickey Mouse."
+  },
+  {
+   "type": "stat",
+   "num": "78",
+   "label": "Years until he got Oswald back",
+   "source": "Disney regained Oswald in 2006",
+   "say": "Disney finally bought Oswald back in 2006."
+  },
+  {
+   "type": "line",
+   "text": "Whoever owns the rights holds the power",
+   "say": "Artists, creators, workers: it is still true today."
+  },
+  {
+   "type": "core",
+   "text": "If you don't own what you create, someone else will.",
+   "say": ""
+  }
+ ]
+}

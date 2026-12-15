@@ -1,0 +1,4 @@
+carl-gustav-jung_01.jpg: Foto: Wikimedia Commons (gemeinfrei)
+  Quelle: https://commons.wikimedia.org/wiki/File:CGJung.jpg
+carl-gustav-jung_02.jpg: Foto: ETH-Bibliothek Zürich, Bildarchiv / Wikimedia Commons (gemeinfrei)
+  Quelle: https://commons.wikimedia.org/wiki/File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163.tif

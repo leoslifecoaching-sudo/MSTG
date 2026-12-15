@@ -1,0 +1,158 @@
+{
+ "ticker": "Wolfgang Pauli died this week, 68 years ago   \u2022   His exclusion principle explains how atoms are built   \u2022   1932: Pauli meets Carl Jung",
+ "audio": "/home/claude/test/pauli_voice.wav",
+ "subs": [
+  {
+   "t0": 0.08,
+   "t1": 1.86,
+   "text": "This week, 68 years ago,"
+  },
+  {
+   "t0": 1.86,
+   "t1": 4.77,
+   "text": "Wolfgang Pauli, the great Swiss Austrian"
+  },
+  {
+   "t0": 4.77,
+   "t1": 6.98,
+   "text": "physicist, died. He was one of"
+  },
+  {
+   "t0": 6.98,
+   "t1": 9.18,
+   "text": "the greatest minds of the 20th"
+  },
+  {
+   "t0": 9.18,
+   "t1": 11.89,
+   "text": "century. He found out that everything"
+  },
+  {
+   "t0": 11.89,
+   "t1": 13.45,
+   "text": "is made out of atoms."
+  },
+  {
+   "t0": 13.45,
+   "t1": 15.37,
+   "text": "Pauli found a key rule for"
+  },
+  {
+   "t0": 15.37,
+   "t1": 16.87,
+   "text": "how atoms are built."
+  },
+  {
+   "t0": 16.87,
+   "t1": 19.0,
+   "text": "Without it, there would be no"
+  },
+  {
+   "t0": 19.0,
+   "t1": 21.21,
+   "text": "chemistry and no solid matter."
+  },
+  {
+   "t0": 21.21,
+   "t1": 22.84,
+   "text": "crisis and he goes to"
+  },
+  {
+   "t0": 22.84,
+   "t1": 24.69,
+   "text": "Carl."
+  },
+  {
+   "t0": 24.69,
+   "t1": 25.26,
+   "text": "G-card."
+  },
+  {
+   "t0": 25.36,
+   "t1": 27.29,
+   "text": "Carl Jung was the founder of"
+  },
+  {
+   "t0": 27.29,
+   "t1": 29.09,
+   "text": "the analytical psychology."
+  },
+  {
+   "t0": 29.09,
+   "t1": 31.36,
+   "text": "He said who looks outside dreams,"
+  },
+  {
+   "t0": 31.36,
+   "t1": 33.23,
+   "text": "who looks inside the wakes."
+  },
+  {
+   "t0": 33.23,
+   "t1": 33.96,
+   "text": "This was a"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "at": 0,
+   "lines": [
+    "The mind",
+    "behind",
+    "the atom"
+   ],
+   "hi": 2,
+   "img": "/mnt/project-files/portraits/wolfgang-pauli/wolfgang-pauli_01.jpg",
+   "credit": "Photo: Bettina Katzenstein / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "type": "photo",
+   "at": 3.0,
+   "img": "/mnt/project-files/portraits/wolfgang-pauli/wolfgang-pauli_01.jpg",
+   "credit": "Photo: Bettina Katzenstein / Wikimedia Commons (CC BY-SA 4.0)",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "out": true
+  },
+  {
+   "type": "line",
+   "at": 6.9,
+   "text": "One of the greatest minds of the 20th century"
+  },
+  {
+   "type": "stat",
+   "at": 13.4,
+   "num": "1",
+   "label": "Key rule for how atoms are built",
+   "source": "Pauli exclusion principle, 1925"
+  },
+  {
+   "type": "line",
+   "at": 16.9,
+   "text": "No rule, no chemistry, no solid matter"
+  },
+  {
+   "type": "stat",
+   "at": 21.2,
+   "num": "1932",
+   "label": "Pauli in crisis",
+   "source": "He turns to Carl Jung"
+  },
+  {
+   "type": "photo",
+   "at": 25.3,
+   "img": "/mnt/project-files/portraits/carl-gustav-jung/carl-gustav-jung_02.jpg",
+   "credit": "Photo: ETH-Bibliothek Z\u00fcrich / Wikimedia Commons (public domain)",
+   "pan": 0.6
+  },
+  {
+   "type": "core",
+   "at": 29.1,
+   "text": "Who looks outside dreams. Who looks inside awakes.",
+   "tag": "CARL JUNG"
+  }
+ ]
+}
